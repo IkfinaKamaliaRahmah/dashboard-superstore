@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Penjualan Superstore</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Dashboard Penjualan Superstore</h1>
+        <p>Visualisasi Data Penjualan Tahun 2015–2018</p>
+    </header>
+
+    <main class="dashboard">
+
+        <div class="chart-card">
+            <h2>Penjualan Berdasarkan Kategori</h2>
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h2>Tren Penjualan Bulanan</h2>
+            <canvas id="lineChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h2>Persentase Penjualan Berdasarkan Wilayah</h2>
+            <canvas id="pieChart"></canvas>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
