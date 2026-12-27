@@ -59,7 +59,7 @@ Dashboard menggunakan tema Sage & Dusty Pink dengan tata letak
 responsif agar informasi dapat dibaca dengan mudah melalui
 desktop maupun smartphone.
 
-## Link Deployment
+## Link Aplikasi
 
-- Repository GitHub: Belum ditambahkan.
-- Aplikasi Vercel: Belum ditambahkan.
+- Repository GitHub: https://github.com/IkfinaKamaliaRahmah/dashboard-superstore
+- Deployment Vercel: https://dashboard-superstore-eight.vercel.app/
